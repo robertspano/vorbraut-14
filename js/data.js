@@ -24,9 +24,9 @@ const APARTMENTS = [
   //   area = BIRT STÆRÐ = birt flatarmál (heildarstærð íbúðar MEÐ sérgeymslu), skv. skráningartöflu.
   //   beds = svefnherbergi.  price = ISK (heiltala).
   // ---- 1. hæð (jarðhæð) — sérafnotareitir / verönd ----
-  { id: '0101', floor: 1, area: 127.2, rooms: 4, beds: 3, type: 'fam', outdoor: 'verond', status: 'sold', plan: '0101.png', planExact: true , parking: 1 },
+  { id: '0101', floor: 1, area: 127.2, rooms: 4, beds: 3, type: 'fam', outdoor: 'verond', status: 'sold', price: 117900000, plan: '0101.png', planExact: true , parking: 1 },
   { id: '0102', floor: 1, area: 70.2,  rooms: 2, beds: 1, type: 'two', outdoor: 'verond', status: 'available', price: 69900000,  plan: '0102.png', planExact: true , parking: 0 },
-  { id: '0103', floor: 1, area: 69.5,  rooms: 2, beds: 1, type: 'two', outdoor: 'verond', status: 'sold', plan: '0103.png', planExact: true , parking: 0 },
+  { id: '0103', floor: 1, area: 69.5,  rooms: 2, beds: 1, type: 'two', outdoor: 'verond', status: 'sold', price: 69300000, plan: '0103.png', planExact: true , parking: 0 },
   { id: '0104', floor: 1, area: 115.6, rooms: 3, beds: 2, type: 'fam', outdoor: 'verond', status: 'available', price: 99900000, plan: '0104.png', planExact: true , parking: 1 },
   // ---- 2. hæð — svalir ----
   { id: '0201', floor: 2, area: 128.8, rooms: 4, beds: 3, type: 'fam', outdoor: 'svalir', balcony: 8.1, status: 'sold', price: 119900000, plan: '0201.png', planExact: true , parking: 1 },
@@ -37,11 +37,11 @@ const APARTMENTS = [
   { id: '0301', floor: 3, area: 130.3, rooms: 4, beds: 3, type: 'fam', outdoor: 'svalir', balcony: 8.1, status: 'available', price: 122900000, plan: '0301.png', planExact: true , parking: 1 },
   { id: '0302', floor: 3, area: 70.1,  rooms: 2, beds: 1, type: 'two', outdoor: 'svalir', balcony: 5.9, status: 'available', price: 69900000,  plan: '0302.png', planExact: true , parking: 0 },
   { id: '0303', floor: 3, area: 68.6,  rooms: 2, beds: 1, type: 'two', outdoor: 'svalir', balcony: 5.9, status: 'available', price: 69900000,  plan: '0303.png', planExact: true , parking: 0 },
-  { id: '0304', floor: 3, area: 130.1, rooms: 4, beds: 3, type: 'fam', outdoor: 'svalir', balcony: 8.1, status: 'sold', plan: '0304.png', planExact: true , parking: 1 },
+  { id: '0304', floor: 3, area: 130.1, rooms: 4, beds: 3, type: 'fam', outdoor: 'svalir', balcony: 8.1, status: 'sold', price: 123900000, plan: '0304.png', planExact: true , parking: 1 },
   // ---- 4. hæð (efsta hæð) — þaksvalir, aukin lofthæð ----
   // Staðfest skv. fasteignasala + skráningartöflu: 0401 = hægri þakíbúð SELD (171,0 m²);
   // 0402 = vinstri þakíbúð TIL SÖLU (167,5 m² / 219,9 m.kr.). Bæði með 2 bílastæði. EKKI víxla aftur.
-  { id: '0401', floor: 4, area: 171.0, rooms: 4, beds: 3, type: 'pent', outdoor: 'thaksvalir', ceiling: '3,45–3,70', status: 'sold', plan: '0401.png', planExact: true, walk3d: true , parking: 2 },
+  { id: '0401', floor: 4, area: 171.0, rooms: 4, beds: 3, type: 'pent', outdoor: 'thaksvalir', ceiling: '3,45–3,70', status: 'sold', price: 209900000, plan: '0401.png', planExact: true, walk3d: true , parking: 2 },
   { id: '0402', floor: 4, area: 167.5, rooms: 4, beds: 3, type: 'pent', outdoor: 'thaksvalir', ceiling: '3,45–3,70', status: 'available', price: 219900000, plan: '0402.png', planExact: true, tex: '0401.png', walk3d: true , parking: 2 },
 ];
 
